@@ -6,7 +6,7 @@
 
 أداة صغيرة تعيش في شريط مهام ويندوز، وتوريك كم باقي على الأذان والإقامة في مدينتك.
 
-<a href="https://github.com/kingpals/qibla/releases/latest/download/Qibla-Setup.exe"><img src="images/download.png" width="300" alt="نزّل قبلة لويندوز"></a>
+<p align="right"><a href="https://github.com/kingpals/qibla/releases/latest/download/Qibla-Setup.exe"><img src="images/download.png" width="300" alt="نزّل قبلة لويندوز"></a></p>
 
 مجانية وبدون إعلانات وبدون حساب. حجم الملف 26 ميجا تقريباً.
 
